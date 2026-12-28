@@ -1,4 +1,4 @@
-name: Vercel Prebuilt Deploy
+name: Vercel main Prebuilt Deploy
 
 on:
   push:
