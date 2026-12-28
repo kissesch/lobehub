@@ -3,7 +3,7 @@ name: Vercel v2.3.11 Prebuilt Deploy
 on:
   push:
     branches:
-      - v2.3.11
+      - 2.3.11
   workflow_dispatch:
     inputs:
       target_environment:
